@@ -1,0 +1,125 @@
+.cooperation {
+    margin-top: 120px;
+}
+
+.cooperation_content {
+    height: 410px;
+    display: flex;
+    margin-top: 50px;
+}
+
+.cooperation_content h3 {
+    margin-bottom: 25px;
+    font-size: 36px;
+    line-height: 110%;
+}
+
+.cooperation_left {
+    background-color: #FDC449;
+    max-width: 380px;
+    width: 100%;
+    padding: 70px 40px 50px 40px;
+    border-radius: 12px;
+    margin-right: 105px;
+}
+
+.cooperation_left-text {
+    max-width: 240px;
+    width: 100%;
+    padding-left: 30px;
+}
+.cooperation_left-text a {
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: 20px;
+    display: block;
+    color: #000;
+}
+
+.cooperation_left-text a:hover {
+    text-decoration: underline;
+}
+
+.cooperation_left-text a:visited {
+    color: #000;
+}
+
+.cooperation_button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 300px;
+    width: 100%;
+    height: 68px;
+    color: #000;
+    margin-top: 47px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    background-color: #FDC449;
+}
+
+.cooperation_button:hover {
+    border: none;
+    background-color: #fff;
+}
+
+.cooperation_center {
+    max-width: 350px;
+    width: 100%;
+    display: flex;
+    padding-top: 70px;
+    margin-right: 100px;
+}
+
+
+.cooperation_center-text p:nth-of-type(n+2) {
+    margin-top: 16px;
+}
+
+.cooperation_right {
+    max-width: 350px;
+    width: 100%;
+    display: flex;
+    padding-top: 70px;
+}
+
+.cooperation_right-text p:nth-of-type(n+2) {
+    margin-top: 16px;
+}
+
+.cooperation_right-text br {
+    display: none;
+}
+
+@media (max-width: 1100px) {
+    .cooperation_content {
+        flex-direction: column;
+        align-items: center;
+    }
+    .cooperation_left,
+    .cooperation_center {
+        margin-right: 0;
+    }
+    .cooperation h2 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .cooperation h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+    .cooperation_right-text br {
+        display: block;
+    }
+    .cooperation_center p,
+    .cooperation_right p{
+            font-size: 14px;
+            max-width: 250px;
+    }
+    .cooperation_center,
+    .cooperation_right {
+        justify-content: center;
+    }
+}

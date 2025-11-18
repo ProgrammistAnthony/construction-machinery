@@ -1,0 +1,135 @@
+.help {
+    margin-top: 120px;
+}
+.help_content {
+    max-width: 1348px;
+    height: 555px;
+    border-radius: 12px;
+    display: flex;
+    background-color: #FEA900;
+}
+.help_left {
+    MAX-width: 620px;
+    width: 100%;
+    height: 555px;
+    overflow: hidden;
+    display: flex;
+    
+}
+.help_left img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 12px 0 012px
+}
+.help_right  {
+    padding: 70px 2px 0px 80px;   
+
+}
+
+.help_right h2 {
+    max-width: 565px;
+    width: 100%;
+    height: 144px;
+    line-height: 120%;
+    margin-bottom: 50px;
+}
+
+.help_right p {
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 30px;
+    max-width: 476px;
+    height: 32px;
+    text-align: center;
+    margin-left: 37px;
+}
+
+.help_right input {
+    max-width: 550px;
+    width: 100%;
+    height: 60px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.44);
+    background-color: #FDC449;
+    font-size: 22px;
+    padding: 17px 30px;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.help_right input::placeholder {
+    color: #000;
+}
+
+.help_right input:focus{
+    outline: 1px solid rgba(255, 255, 255, 0.44);
+}
+
+
+.help_right a {
+    color: #000;
+    text-decoration: underline;
+}
+
+.help_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 550px;
+    width: 100%;
+    height: 68px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 8px;
+
+}
+
+.help_btn:hover {
+    background-color: #fff;
+    color: #000;
+    border: none;
+}
+
+
+@media (max-width: 1380px) {
+    .help_content {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        max-width: 1000px;
+        margin-inline: auto;
+    }
+
+    .help_left,
+    .help_left img {
+        height: 300px;
+        border-radius: 12px 12px 0 0;
+    }
+
+    .help_right {
+        padding: 40px 20px;
+    }
+
+    .help_right h2 {
+        font-size: 28px;
+        height: auto;
+        object-fit: fill;
+    }
+
+    .help_btn,
+    .help_right input {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .help_right h2 {
+        font-size: 24px;
+    }
+
+    .help_right p {
+        font-size: 12px;
+    }
+}

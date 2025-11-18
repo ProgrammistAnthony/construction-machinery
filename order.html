@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Аренда строительной техники в Санкт-Петербурге по выгодным ценам. Быстрая доставка, большой автопарк."/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"/>
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Аренда спецтехники в СПб | СМУ-101</title>
+    <script src="js/header.js" defer></script>
+    <script src="js/order_slider.js" defer></script>
+    <script src="js/recommendation_slider.js" defer></script>
+    <script src="js/order.js" defer></script>
+    <script src="https://unpkg.com/imask" defer></script>
+    <script src="js/help.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js" defer></script>
+  </head>
+  <body>
+    <!-- Header -->
+
+    <header class="header">
+      <div class="container">
+        <div class="header_content">
+          <div class="header_left">
+            <div class="header_logo">
+              <a href="#"><img src="img/logo.svg" alt="Логотип СМУ-101" class="logo"></a>
+            </div>
+            <div class="header_finder">
+              <form action="">
+                <label>
+                  <input type="search" name="" placeholder="Поиск техники" />
+                </label>
+              </form>
+              <button class="header_button">Найти</button>
+            </div>
+          </div>
+          <div class="header_right">
+            <div class="header_contacts">
+              <a href="mailto:zakaz@smu-101.ru" class="email"
+                >zakaz@smu-101.ru</a
+              >
+              <a href="tel:+78126350564">+7 (812) 635-05-64</a>
+            </div>
+            <button class="menu-burger" aria-label="Открыть меню">
+              <span></span><span></span><span></span>
+            </button>
+            <nav class="header_nav">
+              <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Аренда спецтехники</a></li>
+                <li><a href="#">Услуги</a></li>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu">
+      <button class="mobile-close" aria-label="Закрыть меню">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" />
+        </svg>
+      </button>
+    
+      <nav class="mobile-nav">
+        <ul>
+          <li><a href="#">Главная</a></li>
+    
+          <!-- Аренда спецтехники -->
+          <li class="has-submenu">
+            <a href="#">Аренда спецтехники <img src="img/arrow.svg" alt="Стрелка направления" class="arrow"></a>
+            <ul class="submenu">
+              <li class="has-submenu">
+                <a href="#">Экскаваторы <img src="img/arrow.svg" alt="Стрелка направления" class="arrow"></a>
+                <ul class="submenu">
+                  <li><a href="#">Гусеничные экскаваторы</a></li>
+                  <li><a href="#">Колесные экскаваторы</a></li>
+                  <li><a href="#">Мини‑экскаваторы</a></li>
+                  <li><a href="#">Экскаваторы‑погрузчики</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Бульдозеры</a></li>
+              <li><a href="#">Автокраны</a></li>
+              <li><a href="#">Автовышки</a></li>
+              <li class="has-submenu">
+                <a href="#">Манипуляторы <img src="img/arrow.svg" alt="Стрелка направления" class="arrow"></a>
+                <ul class="submenu">
+                  <li><a href="#">3 тонны</a></li>
+                  <li><a href="#">4 тонны</a></li>
+                  <li><a href="#">5 тонн</a></li>
+                  <li><a href="#">7 тонн</a></li>
+                  <li><a href="#">10 тонн</a></li>
+                </ul>
+              </li>
+              <li class="has-submenu">
+                <a href="#">Дорожные катки <img src="img/arrow.svg" alt="Стрелка направления" class="arrow"></a>
+                <ul class="submenu">
+                  <li><a href="#">Асфальтные</a></li>
+                  <li><a href="#">Грунтовые</a></li>
+                  <li><a href="#">Комбинированные</a></li>
+                </ul>
+              </li>
+              <li><a href="#">МТЗ‑щетки</a></li>
+              <li><a href="#">Поливомоечные машины</a></li>
+              <li><a href="#">Бортовые машины</a></li>
+              <li><a href="#">Шаланды</a></li>
+              <li class="has-submenu">
+                <a href="#">Погрузчики <img src="img/arrow.svg" alt="Стрелка направления" class="arrow"></a>
+                <ul class="submenu">
+                  <li><a href="#">Фронтальные</a></li>
+                  <li><a href="#">Телескопические</a></li>
+                  <li><a href="#">Мини погрузчики</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Тралы</a></li>
+              <li class="has-submenu">
+                <a href="#">Эвакуаторы <img src="img/arrow.svg" alt="Стрелка направления" class="arrow"></a>
+                <ul class="submenu">
+                  <li><a href="#">Грузовые</a></li>
+                  <li><a href="#">Легковые</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Ямобуры</a></li>
+              <li class="has-submenu">
+                <a href="#">Подъемники <img src="img/arrow.svg" alt="Стрелка направления" class="arrow"></a>
+                <ul class="submenu">
+                  <li><a href="#">Коленчатые</a></li>
+                  <li><a href="#">Ножничные</a></li>
+                  <li><a href="#">Телескопические</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+    
+          
+          <li><a href="#">Услуги</a></li>
+          <li><a href="#">О нас</a></li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+
+
+
+
+    <!--Order -->
+
+    <section class="order ">
+        <div class="container">
+
+          <nav class="bread_crumbs" aria-label="Хлебные крошки">
+            <ul>
+              <li><a href="/">СМУ 101</a></li>
+              <li><img src="img/bread_crumbs_arrow.svg" alt="Стрелка направления вложенности ссылки"><a href="#">Аренда спецтехники</a></li>
+              <li><img src="img/bread_crumbs_arrow.svg" alt="Стрелка направления вложенности ссылки"><a href="#">Каталог</a></li>
+            </ul>
+          </nav>
+
+            <div class="order_content">
+
+              <!-- Slider -->
+                <div class="order_left">
+                    <div class="order_slider">
+
+
+                        <div class="order_slider-main">
+                          <a
+                          data-fancybox="order-gallery"
+                          href="img/order_slider/pos1.png"
+                        >
+                          <img src="img/order_slider/pos1.png" alt="CAT D5 — вид спереди">
+                        </a>
+                        </div>
+
+                        
+                        <button class="order_slider-nav orderPrev" aria-label="Предыдущий кадр">
+                          <svg
+                          width="12"
+                          height="22"
+                          viewBox="0 0 12 22"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                          >
+                          <path d="M10 21L2 11L10 1" stroke="currentColor" stroke-width="3" />
+                          </svg>
+                        </button>
+                        <button class="order_slider-nav orderNext" aria-label="Следующий кадр">
+                          <svg width="12" height="22" viewBox="0 0 12 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 1L10 11L2 21" stroke="currentColor" stroke-width="3"/>
+                            </svg>
+                        </button>
+
+                        <div class="order_slider-thumbs-wrapper">
+                        <div class="order_slider-thumbs">
+                            <button class="thumb active">
+                                <img src="img/order_slider/pos1.png" alt="Изображение">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos2.png" alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos3.png" alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos4.png"   alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos4.png"   alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos4.png"   alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos4.png"   alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos4.png"   alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos4.png"   alt="">
+                            </button>
+                            <button class="thumb">
+                                <img src="img/order_slider/pos4.png"   alt="">
+                            </button>
+                            
+                            
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="order_publicity">
+                        <div class="order_publicity-left">
+                            <img src="img/traktor.svg" alt="Иконка трактора">
+                            <p>Подача техники в день заказа</p>
+                        </div>
+                        <div class="order_publicity-right">
+                            <img src="img/list.svg" alt="Иконка листка">
+                            <p>Оперативное оформление документов</p>
+                        </div>
+                    </div>
+
+                    <div class="order_tabs">
+                        <div class="order_tabs-buttons">
+                            <button class="tab-btn active" data-tab="description">Описание</button>
+                            <button class="tab-btn" data-tab="characteristics">Характеристики</button>
+                        </div>
+
+                        <div class="tab-content active" id="description">
+                            <p>СМУ — 101 предоставляет возможность заключить договор на аренду экскаватора с оперативным оформлением заказа и на выгодных условиях. Новая спецтехника мировых брендов имеет высокую производительность, полную надёжность и безопасность. Машины обладают необходимой устойчивостью для повышенных нагрузок, жёсткостью соединений и мощнейшими приводами.</p>
+                            <p>Бульдозер Caterpillar D5 — это компактная и мощная строительная машина, предназначенная для выполнения земляных работ, планировки и подготовки площадок. Этот бульдозер славится своей надёжностью, манёвренностью и высокой производительностью, что делает его идеальным выбором для работы в ограниченных пространствах и на сложных участках.</p>
+                            <p> С отличной производительностью и надёжностью, этот бульдозер оснащён эффективным дизельным двигателем, который обеспечивает высокую мощность при низком уровне расхода топлива. Его компактные размеры и манёвренность делают CAT D5N идеальным выбором для работы в ограниченных пространствах и на сложных рельефах. Кабина оператора спроектирована с учётом комфорта и безопасности, обеспечивая хороший обзор и лёгкий доступ к управлению. Бульдозер активно используется в строительстве, сельском хозяйстве и горной промышленности, благодаря своей надёжности и высокой производительности, он способен справляться с интенсивными нагрузками и различными рабочими условиями.</p>
+                            <p>Минимальная смена 8 часов, доставка осуществляется на трале.</p>
+                            <p>Бульдозер предоставляется от собственника, с топливом и полным набором документов.</p>
+                            <p>Любая форма оплаты: наличный и безналичный расчет, с НДС и без.</p>
+                        </div>
+
+                        <div class="tab-content" id="characteristics">
+                            <ul>
+                            <li>Масса: 17-19 т</li>
+                            <li>Ширина отвала: 3.2 м</li>
+                            <li>Объем отвала: 3.2 м³</li>
+                            <li>Макс. заглубление: 0.63 м</li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="order_right">
+                    <div class="order_title">
+                        <!-- <h3>Caterpillar D5</h3>
+                        <span>бульдозер</span> -->
+                        <div class="title-wrapper">
+                          <h3>Caterpillar D5</h3>
+                          <span>бульдозер</span>
+                      </div>
+                    </div>
+                    <div class="order_price">
+                        <p>от <span>2 125</span> руб/час</p>
+                        <p>от <span>12 100</span> руб/смена</p>
+                    </div>
+                    <div class="order_parameters">
+                      <p>Основные параметры</p>
+                        <div class="order_parameters-description">
+                            <p>Масса</p>
+                            <p>17-19 т</p>
+                        </div>
+                        <div class="order_parameters-description">
+                            <p>Ширина отвала</p>
+                            <p>3,2 м</p>
+                        </div>
+                        <div class="order_parameters-description">
+                            <p>Объем отвала</p>
+                            <p>3,2 м3</p>
+                        </div>
+                        <div class="order_parameters-description">
+                            <p>Макс. заглубление</p>
+                            <p>0,63 м</p>
+                        </div>
+                    </div>
+                    <div class="order_buttons">
+                        <button class="order_btm-main">Заказать Caterpillar D5</button>
+                        <div class="order_btn-second">
+                            <button class="order_btn-second_btn-1"><img src="img/message.svg" alt="Иконка сообщения">Написать</button>
+                            <button class="order_btn-second_btn-2"><img src="img/phone.svg" alt="Иконка телефона">Позвонить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Recommendation -->
+        <section class="recommendation">
+            <div class="container">
+            <div class="recommendation_content">
+                <h2>Похожая техника</h2>
+                <div class="recommendation_slider">
+                <button class="recommendation_btn prev" aria-label="предыдущий">
+                    <svg
+                    width="12"
+                    height="22"
+                    viewBox="0 0 12 22"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <path d="M10 21L2 11L10 1" stroke="currentColor" stroke-width="3" />
+                    </svg>
+                </button>
+                <div class="recommendation_articles">
+
+                    <div class="recommendation_article">
+                    <div class="recommendation_article-img">
+                    <img src="img/article_bg.png" alt="Изображение товара" />
+                    <span class="stripe-1"></span>
+                    <span class="stripe-2">бульдозер</span>
+                    <span class="stripe-3">Caterpillar D5</span>
+                    </div>
+                    <div class="recommendation_article-description">
+                    <div class="recommendation_article-description-text">
+                        <p>Масса</p>
+                        <p>17-19т</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Ширина отвала</p>
+                        <p>3.2 м</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Объем отвала</p>
+                        <p>3,2 м3</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Макс. загубление</p>
+                        <p>0.63 м</p>
+                    </div>
+                    <p class="recommendation_article-price">от <span>2 125</span> руб/час</p>
+                    <!-- <div class="recommendation_article-buttons">
+                        <button class="recommendation_article-btn btn-1">
+                            <img src="img/message.svg" alt="Написать" />Написать
+                        </button>
+                        <button class="recommendation_article-btn btn-2">
+                            <img src="img/phone.svg" alt="Позвонить" />Позвонить
+                        </button>
+                    </div> -->
+                    </div>
+                </div>
+
+                <div class="recommendation_article">
+                    <div class="recommendation_article-img">
+                        <img src="img/article_bg.png" alt="Изображение товара" />
+                        <span class="stripe-1"></span>
+                        <span class="stripe-2">бульдозер</span>
+                        <span class="stripe-3">Caterpillar D5</span>
+                    </div>
+                    <div class="recommendation_article-description">
+                    <div class="recommendation_article-description-text">
+                        <p>Масса</p>
+                        <p>17-19т</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Ширина отвала</p>
+                        <p>3.2 м</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Объем отвала</p>
+                        <p>3,2 м3</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Макс. загубление</p>
+                        <p>0.63 м</p>
+                    </div>
+                    <p class="recommendation_article-price">от <span>2 125</span> руб/час</p>
+                    <!-- <div class="recommendation_article-buttons">
+                        <button class="recommendation_article-btn btn-1">
+                            <img src="img/message.svg" alt="Написать" />Написать
+                        </button>
+                        <button class="recommendation_article-btn btn-2">
+                            <img src="img/phone.svg" alt="Позвонить" />Позвонить
+                        </button>
+                    </div> -->
+                    </div>
+                </div>
+
+                <div class="recommendation_article">
+                    <div class="recommendation_article-img">
+                    <img src="img/article_bg.png" alt="Изображение товара" />
+                    <span class="stripe-1"></span>
+                    <span class="stripe-2">бульдозер</span>
+                    <span class="stripe-3">Caterpillar D5</span>
+                    </div>
+                    <div class="recommendation_article-description">
+                    <div class="recommendation_article-description-text">
+                        <p>Масса</p>
+                        <p>17-19т</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Ширина отвала</p>
+                        <p>3.2 м</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Объем отвала</p>
+                        <p>3,2 м3</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Макс. загубление</p>
+                        <p>0.63 м</p>
+                    </div>
+                    <p class="recommendation_article-price">от <span>2 125</span> руб/час</p>
+                    <!-- <div class="recommendation_article-buttons">
+                        <button class="recommendation_article-btn btn-1">
+                        <img src="img/message.svg" alt="Написать" />Написать
+                        </button>
+                        <button class="recommendation_article-btn btn-2">
+                        <img src="img/phone.svg" alt="Позвонить" />Позвонить
+                        </button>
+                    </div> -->
+                    </div>
+                </div>
+
+                <div class="recommendation_article">
+                    <div class="recommendation_article-img">
+                    <img src="img/article_bg.png" alt="Изображение товара" />
+                    <span class="stripe-1"></span>
+                    <span class="stripe-2">бульдозер</span>
+                    <span class="stripe-3">Caterpillar D5</span>
+                    </div>
+                    <div class="recommendation_article-description">
+                    <div class="recommendation_article-description-text">
+                        <p>Масса</p>
+                        <p>17-19т</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Ширина отвала</p>
+                        <p>3.2 м</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Объем отвала</p>
+                        <p>3,2 м3</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Макс. загубление</p>
+                        <p>0.63 м</p>
+                    </div>
+                    <p class="recommendation_article-price">от <span>2 125</span> руб/час</p>
+                    <!-- <div class="recommendation_article-buttons">
+                        <button class="recommendation_article-btn btn-1">
+                        <img src="img/message.svg" alt="Написать" />Написать
+                        </button>
+                        <button class="recommendation_article-btn btn-2">
+                        <img src="img/phone.svg" alt="Позвонить" />Позвонить
+                        </button>
+                    </div> -->
+                    </div>
+                </div>
+
+                <div class="recommendation_article">
+                    <div class="recommendation_article-img">
+                    <img src="img/article_bg.png" alt="Изображение товара" />
+                    <span class="stripe-1"></span>
+                    <span class="stripe-2">бульдозер</span>
+                    <span class="stripe-3">Caterpillar D5</span>
+                    </div>
+                    <div class="recommendation_article-description">
+                    <div class="recommendation_article-description-text">
+                        <p>Масса</p>
+                        <p>17-19т</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Ширина отвала</p>
+                        <p>3.2 м</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Объем отвала</p>
+                        <p>3,2 м3</p>
+                    </div>
+                    <div class="recommendation_article-description-text">
+                        <p>Макс. загубление</p>
+                        <p>0.63 м</p>
+                    </div>
+                    <p class="recommendation_article-price">от <span>2 125</span> руб/час</p>
+                    <!-- <div class="recommendation_article-buttons">
+                        <button class="recommendation_article-btn btn-1">
+                        <img src="img/message.svg" alt="Написать" />Написать
+                        </button>
+                        <button class="recommendation_article-btn btn-2">
+                        <img src="img/phone.svg" alt="Позвонить" />Позвонить
+                        </button>
+                    </div> -->
+                    </div>
+                </div>
+                </div>
+                <button class="recommendation_btn next" aria-label="следующий">
+                    <svg width="12" height="22" viewBox="0 0 12 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 1L10 11L2 21" stroke="currentColor" stroke-width="3"/>
+                    </svg>
+                </button>
+            </div>
+            </div>
+        </div>
+        </section>
+
+
+
+
+    <!-- Cooperation-->
+
+    <section class="cooperation ">
+      <div class="container">
+        <h2>3 шага к сотрудничеству</h2>
+        <div class="cooperation_content">
+          <div class="cooperation_left">
+            <div class="cooperation_left-text">
+              <h3>Заявка</h3>
+              <p>
+                Оставьте заявку на сайте, через WhatsApp или по номеру телефона:
+              </p>
+              <a href="tel:+78126350564">+7 (812) 635-05-64</a>
+            </div>
+            <button class="cooperation_button">Каталог техники</button>
+          </div>
+          <div class="cooperation_center">
+            <div class="cooperation_center-text">
+              <h3>Консультация</h3>
+              <p>
+                Проконсультируем по интересующей вас технике и актуальным ценам.
+              </p>
+              <p>Подберём технику по параметрам.</p>
+              <p>
+                Возможен выезд специалистов на объект для оценки работ перед
+                оформлением аренды.
+              </p>
+            </div>
+          </div>
+          <div class="cooperation_right">
+            <div class="cooperation_right-text">
+              <h3>Договор и оплата</h3>
+              <p>Составим договор, в котором согласуем все условия.</p>
+              <p>Техника отправляется на объект после оплаты аванса.</p>
+              <p>Полная оплата аренды проводится по завершению всех работ.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CMU-->
+
+    <section class="cmu cmu_order">
+      <div class="container">
+        <div class="cmu_content">
+          <div class="cmu_left">
+            <h2>ООО «СМУ-101»</h2>
+            <p>
+              ООО «СМУ-101» оказывает услуги по аренде спецтехники
+              в Санкт-Петербурге и Ленинградской области.
+            </p>
+            <p>
+              За десятки лет работы в компании чётко выстроилась структура,
+              процессы взаимодействия с клиентами, логистика поставок,
+              профессионализм обслуживания машин.
+            </p>
+            <p>
+              Предприятие имеет в распоряжении полный перечень механизированных
+              средств и навесного оборудования. Обслуживанием и управлением
+              техники занимается персонал с высоким уровнем квалификации
+              и опыта.
+            </p>
+          </div>
+          <div class="cmu_img"><img src="img/cmu.png" alt="Экскаваторы" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Help -->
+
+    <section class="help ">
+      <div class="container">
+        <div class="help_content">
+          <div class="help_left">
+            <img src="img/bg_help.jpg" alt="Трактор" />
+          </div>
+          <div class="help_right">
+            <h2>нужна помощь с выбором техники?</h2>
+            <form action="">
+              <label>
+                <input type="tel" name="phone" placeholder="+7 " required />
+              </label>
+            </form>
+            <button class="help_btn">Заказать консультацию</button>
+            <p>
+              Нажимая “Отправить”, вы соглашаетесь с
+              <span><a href="#">Политикой конфиденциальности</a></span> и даете
+              разрешение на обработку персональных данных
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer_content">
+          <div class="footer_left">
+            <nav class="footer_nav">
+              <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Аренда спецтехники</a></li>
+                <li><a href="#">Услуги</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+              </ul>
+            </nav>
+            <div class="footer_logo">
+              <a href="#"><img src="img/logo.svg" alt="Логотип СМУ-101"></a>
+            </div>
+          </div>
+          <div class="footer_right">
+            <p>&copy; СМУ 101 — все права защищены 2025</p>
+            <div class="footer_contacts">
+              <a href="mailto:zakaz@smu-101.ru" class="email"
+                >zakaz@smu-101.ru</a
+              >
+              <a href="tel:+78126350564">+7 (812) 635-05-64</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

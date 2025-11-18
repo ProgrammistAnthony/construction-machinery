@@ -1,0 +1,73 @@
+.hero {
+    padding-top: 70px;
+    background: url('/img/wrapper.png') center / cover no-repeat;
+    height: 858px;
+}
+
+.hero_content,
+.hero_bottom {
+    width: 100%;
+    max-width: 1348px;
+}
+
+.hero_bottom {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero_bottom > p {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-top: 20px;
+    max-width: 333px;
+    height: 52px;
+}
+
+.hero_button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 392px;
+    height: 68px;
+    margin-top: 97px;
+    border-radius: 8px;
+    background-color: #000;
+    color: #fff;
+    transition: background-color 0.3s ease;
+    border: none;
+}
+
+.hero_button:hover {
+    background-color: #FEA900;
+}
+
+@media (max-width: 1378px) {
+    .hero_content,
+    .hero_bottom {
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 800px) {
+    .hero_content,
+    .hero_bottom {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero_content,
+    .hero_bottom {
+        /* max-width: 300px; */
+        width: 100%;
+    }
+}
+
+@media (max-width: 370px) {
+    .hero_bottom p,
+    .hero_content h1 {
+        text-align: center;
+    }
+}
